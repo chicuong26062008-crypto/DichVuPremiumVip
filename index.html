@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch vụ Premium – Cường Tâm</title>
+
+<style>
+*{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto}
+body{margin:0;background:#0b0b0b;color:#fff}
+.hidden{display:none}
+.container{max-width:1100px;margin:auto;padding:16px}
+h1{text-align:center;margin-bottom:24px}
+h2{text-align:center;margin-bottom:16px}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:16px;
+}
+.app{
+  background:#151515;
+  padding:20px;
+  border-radius:18px;
+  text-align:center;
+  cursor:pointer;
+  transition:.3s;
+}
+.app:hover{transform:scale(1.05)}
+.app img{width:64px;height:64px;margin-bottom:10px}
+
+.card{
+  background:#151515;
+  padding:18px;
+  border-radius:18px;
+  margin-bottom:14px;
+}
+.card p{font-size:14px;line-height:1.5}
+
+.buy{
+  margin-top:10px;
+  padding:10px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#00ff99,#00ccff);
+  color:#000;
+  font-weight:700;
+  text-align:center;
+  cursor:pointer;
+}
+
+.back{
+  margin-bottom:16px;
+  cursor:pointer;
+  color:#00ff99;
+}
+
+/* BUY BOX */
+.buy-box{
+  max-width:360px;
+  margin:60px auto;
+  background:#151515;
+  padding:24px;
+  border-radius:18px;
+  text-align:center;
+}
+.buy-box a{
+  display:block;
+  margin-top:12px;
+  padding:12px;
+  border-radius:12px;
+  background:#0068ff;
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+}
+
+/* ZALO FLOAT */
+.zalo-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#0068ff;
+  padding:14px 18px;
+  border-radius:50px;
+  font-weight:700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ================= HOME ================= -->
+<div id="home">
+<h1>DỊCH VỤ PREMIUM</h1>
+
+<div class="grid">
+  <div class="app" onclick="openTab('netflix')">
+    <img src="https://cdn-icons-png.flaticon.com/512/5977/5977590.png">
+    <b>Netflix</b>
+  </div>
+  <div class="app" onclick="openTab('youtube')">
+    <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+    <b>YouTube</b>
+  </div>
+  <div class="app" onclick="openTab('spotify')">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png">
+    <b>Spotify</b>
+  </div>
+  <div class="app" onclick="openTab('locket')">
+    <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png">
+    <b>Locket</b>
+  </div>
+</div>
+</div>
+
+<!-- ================= NETFLIX ================= -->
+<div id="netflix" class="hidden">
+<div class="back" onclick="backHome()">← Quay lại</div>
+<h2>Netflix (4K – HDR)</h2>
+
+<div class="card">
+<p><b>Dùng chung 1 tháng – 40K</b></p>
+<p>Profile chung, có thể bị out. Đợi 5–10p vào lại</p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+
+<div class="card">
+<p><b>Dùng riêng 1 tháng – 60K</b></p>
+<p>Tài khoản riêng, có mã PIN</p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+
+<div class="card">
+<p><b>3 tháng dùng chung – 110K</b></p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+
+<div class="card">
+<p><b>3 tháng dùng riêng – 170K</b></p>
+<p>Lưu ý: 1 ĐT + 1 TV, không đổi mật khẩu</p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+</div>
+
+<!-- ================= YOUTUBE ================= -->
+<div id="youtube" class="hidden">
+<div class="back" onclick="backHome()">← Quay lại</div>
+<h2>YouTube Premium</h2>
+
+<div class="card">
+<p><b>Cá nhân – 25K/tháng</b></p>
+<p>1 mail duy nhất</p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+
+<div class="card">
+<p><b>Gia đình – 55K/tháng</b></p>
+<p>Thêm 4 mail người thân</p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+
+<div class="card">
+<p><b>Gỡ dính family – 20K</b></p>
+<div class="buy" onclick="openBuy()">MUA</div>
+</div>
+</div>
+
+<!-- ================= BUY ================= -->
+<div id="buy" class="hidden">
+<div class="back" onclick="backHome()">← Trang chủ</div>
+<div class="buy-box">
+<h2>Liên hệ Zalo</h2>
+<a href="https://zalo.me/0372858433">0372 858 433 (Cường)</a>
+<a href="https://zalo.me/0363239464">0363 239 464 (Tâm)</a>
+<a href="https://zalo.me/g/cfittw900">Nhóm Zalo giao lưu</a>
+</div>
+</div>
+
+</div>
+
+<div class="zalo-float">💬 Zalo</div>
+
+<script>
+function hideAll(){
+  document.querySelectorAll('.container > div').forEach(d=>d.classList.add('hidden'));
+}
+function openTab(id){
+  hideAll();
+  document.getElementById(id).classList.remove('hidden');
+}
+function backHome(){
+  hideAll();
+  document.getElementById('home').classList.remove('hidden');
+}
+function openBuy(){
+  hideAll();
+  document.getElementById('buy').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
